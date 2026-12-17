@@ -1,4 +1,4 @@
-# Review Paper dan GitHub: Deteksi Penyakit Tanaman dari Foto Daun
+# Review Paper dan GitHub: Automated Hate Speech Detection and the Problem of Offensive Language
 
 **Nama:** Gharsyatul Mutaqin  
 **NPM:** 1052600018 
